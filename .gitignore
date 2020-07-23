@@ -3,3 +3,5 @@
 CppDroid/
 *.py
 *.rst
+config.bat
+node_modules
